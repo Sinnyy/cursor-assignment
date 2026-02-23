@@ -1,0 +1,19 @@
+Refactor this static HTML pricing card into a reusable React component.
+
+Requirements:
+
+Convert to a functional component called PricingCard
+
+Accept props: title (string), price (string), features (array of strings)
+
+Map features dynamically
+
+Keep styling clean and reusable
+
+Fix any HTML or CSS bugs
+
+Improve layout and accessibility
+
+Use modern best practices
+
+Optional: convert styling to Tailwind CSS
